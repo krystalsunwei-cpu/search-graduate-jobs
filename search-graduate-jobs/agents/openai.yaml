@@ -1,0 +1,4 @@
+interface:
+  display_name: "Search Graduate Jobs"
+  short_description: "Find and rank verified new-graduate job opportunities"
+  default_prompt: "Use $search-graduate-jobs to find, verify, rank, and track suitable new-graduate jobs for me."
